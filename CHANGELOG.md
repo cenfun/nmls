@@ -1,5 +1,9 @@
 # Changelog
 
+* 4.0.5
+    * update runtime dependencies: commander to 15.1.0, glob to 15.0.5, and ignore to 7.0.18
+    * update development dependencies: eslint to 10.17.0 and eslint-config-plus to 2.1.0
+
 * 4.0.4
     * update dependencies
 
