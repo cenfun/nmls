@@ -1,8 +1,15 @@
 # nmls - Node Modules List
-An analysis tool to show dependencies detail in node modules folder.
+
+**nmls** shows you what’s taking up space in `node_modules`.
 
 ![](https://img.shields.io/npm/v/nmls)
 ![](https://img.shields.io/npm/dt/nmls)
+
+![The heaviest objects in the universe: the Sun, a neutron star, a black hole, and finally node_modules](https://raw.githubusercontent.com/cenfun/nmls/master/assets/node-modules.png)
+
+You installed one small package. So why does `node_modules` feel heavier than a black hole? Even a tiny package can pull in hundreds of dependencies, each with files and dependencies of its own.
+
+Run `nmls -f -s dSize` to sort packages by the total size of their dependencies and show file counts. The `Size` column shows the size of the package itself, while `Deps Size` shows the combined size of its dependencies. To take a closer look at one package, run `nmls <name>`.
 
 # CLI Usage
 ```sh
